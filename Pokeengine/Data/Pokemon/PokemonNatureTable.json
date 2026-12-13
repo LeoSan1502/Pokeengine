@@ -1,0 +1,152 @@
+{
+  "Hardy": [
+    {
+      "IncreasedStat": "NONE",
+      "DecreasedStat": "NONE"
+    }
+  ],
+  "Docile": [
+    {
+      "IncreasedStat": "NONE",
+      "DecreasedStat": "NONE"
+    }
+  ],
+  "Serious": [
+    {
+      "IncreasedStat": "NONE",
+      "DecreasedStat": "NONE"
+    }
+  ],
+  "Bashful": [
+    {
+      "IncreasedStat": "NONE",
+      "DecreasedStat": "NONE"
+    }
+  ],
+  "Quirky": [
+    {
+      "IncreasedStat": "NONE",
+      "DecreasedStat": "NONE"
+    }
+  ],
+  "Adamant": [
+    {
+      "IncreasedStat": "ATTACK",
+      "DecreasedStat": "SPECIAL_ATTACK"
+    }
+  ],
+  "Lonely": [
+    {
+      "IncreasedStat": "ATTACK",
+      "DecreasedStat": "DEFENSE"
+    }
+  ],
+  "Brave": [
+    {
+      "IncreasedStat": "ATTACK",
+      "DecreasedStat": "SPEED"
+    }
+  ],
+  "Naughty": [
+    {
+      "IncreasedStat": "ATTACK",
+      "DecreasedStat": "SPECIAL_DEFENSE"
+    }
+  ],
+  "Bold": [
+    {
+      "IncreasedStat": "DEFENSE",
+      "DecreasedStat": "ATTACK"
+    }
+  ],
+  "Relaxed": [
+    {
+      "IncreasedStat": "DEFENSE",
+      "DecreasedStat": "SPEED"
+    }
+  ],
+  "Impish": [
+    {
+      "IncreasedStat": "DEFENSE",
+      "DecreasedStat": "SPECIAL_ATTACK"
+    }
+  ],
+  "Lax": [
+    {
+      "IncreasedStat": "DEFENSE",
+      "DecreasedStat": "SPECIAL_DEFENSE"
+    }
+  ],
+  "Timid": [
+    {
+      "IncreasedStat": "SPEED",
+      "DecreasedStat": "ATTACK"
+    }
+  ],
+  "Jolly": [
+    {
+      "IncreasedStat": "SPEED",
+      "DecreasedStat": "SPECIAL_ATTACK"
+    }
+  ],
+  "Hasty": [
+    {
+      "IncreasedStat": "SPEED",
+      "DecreasedStat": "DEFENSE"
+    }
+  ],
+  "Naive": [
+    {
+      "IncreasedStat": "SPEED",
+      "DecreasedStat": "SPECIAL_DEFENSE"
+    }
+  ],
+  "Modest": [
+    {
+      "IncreasedStat": "SPECIAL_ATTACK",
+      "DecreasedStat": "ATTACK"
+    }
+  ],
+  "Mild": [
+    {
+      "IncreasedStat": "SPECIAL_ATTACK",
+      "DecreasedStat": "DEFENSE"
+    }
+  ],
+  "Quiet": [
+    {
+      "IncreasedStat": "SPECIAL_ATTACK",
+      "DecreasedStat": "SPEED"
+    }
+  ],
+  "Rash": [
+    {
+      "IncreasedStat": "SPECIAL_ATTACK",
+      "DecreasedStat": "SPECIAL_DEFENSE"
+    }
+  ],
+  "Calm": [
+    {
+      "IncreasedStat": "SPECIAL_DEFENSE",
+      "DecreasedStat": "ATTACK"
+    }
+  ],
+  "Gentle": [
+    {
+      "IncreasedStat": "SPECIAL_DEFENSE",
+      "DecreasedStat": "DEFENSE"
+    }
+  ],
+  "Sassy": [
+    {
+      "IncreasedStat": "SPECIAL_DEFENSE",
+      "DecreasedStat": "SPEED"
+    }
+  ],
+  "Careful": [
+    {
+      "IncreasedStat": "SPECIAL_DEFENSE",
+      "DecreasedStat": "SPECIAL_ATTACK"
+    }
+  ]
+}
