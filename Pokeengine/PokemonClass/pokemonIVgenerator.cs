@@ -1,5 +1,4 @@
-using Pokeengine.PokemonClass;
-using System;
+using Pokeengine.Core;
 
 namespace Pokeengine.PokemonClass
 {
@@ -48,7 +47,6 @@ namespace Pokeengine.PokemonClass
 
         public void PokemonIVhire()
         {
-            // Bu metot yalnızca mevcut sonuçları görüntüler; IV değerlerini yeniden üretmez.
             Console.WriteLine("SPEED: " + totalSpeed);
             Console.WriteLine("ATTACK: " + totalAttack);
             Console.WriteLine("DEFENSE: " + totalDefense);

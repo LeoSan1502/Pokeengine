@@ -1,6 +1,4 @@
-﻿using System.Collections.Generic;
-
-namespace Pokeengine.PokemonClass
+﻿namespace Pokeengine.Core
 {
     public class PokemonNatureSystem
     {
@@ -37,11 +35,10 @@ namespace Pokeengine.PokemonClass
         public int RandomNatureGenerate;
         public void randomnaturegenerator()
         {
-            RandomNatureGenerate = rndm.Next(0, 26);
+            RandomNatureGenerate = rndm.Next(1, 26);
             PokemonNature nature = (PokemonNature)RandomNatureGenerate;
         }
 
-        // Dosya bir kez okunur, sonra hafızadan kullanılır
         private readonly Dictionary<PokemonNature, List<NatureData>> natures =
             DataLoader.Load<Dictionary<PokemonNature, List<NatureData>>>("Data/natures.json");
 

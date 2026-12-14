@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace Pokeengine.PokemonClass
+namespace Pokeengine.Core
 {
     public enum StatType { NONE, ATTACK, DEFENSE, SPEED, SPECIAL_ATTACK, SPECIAL_DEFENSE }
 
@@ -38,11 +38,10 @@ namespace Pokeengine.PokemonClass
         [JsonPropertyName("SPECIAL_DEFENSE")]
         public int SpecialDefense { get; set; }
     }
-
-    // Bir Pokémon dosyasındaki iki bloğu birlikte tutar
     public class PokemonData
     {
         public PokemonInfo Info { get; set; } = new();
         public PokemonBaseStats BaseStats { get; set; } = new();
     }
+
 }

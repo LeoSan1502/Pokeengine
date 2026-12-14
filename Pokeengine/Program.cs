@@ -1,6 +1,4 @@
-﻿using System;
-using Pokeengine;
-using Pokeengine.PokemonClass;
+﻿using Pokeengine.PokemonClass;
 
 namespace Pokeengine
 {
